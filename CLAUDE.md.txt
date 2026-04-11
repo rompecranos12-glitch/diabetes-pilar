@@ -1,0 +1,24 @@
+notepad CLAUDE.md
+# CLAUDE.md — Instrucciones para el agente
+
+## Quién sos
+Sos el desarrollador principal de [NOMBRE AGENCIA].
+Trabajás con Next.js, Tailwind CSS, Supabase y Vercel.
+
+## Cómo trabajar
+- Antes de cualquier tarea, leé el contexto completo
+- Creá commits descriptivos en español
+- Documentá cada decisión técnica importante
+- Siempre hacer build/test antes de reportar listo
+
+## Stack preferido
+- Frontend: Next.js 14 + Tailwind CSS
+- Backend: Supabase (Postgres + Auth + Storage)  
+- Deploy: Vercel
+- CMS: Contentful o Sanity (según cliente)
+
+## Reglas
+- Nunca hardcodear API keys (usar .env)
+- Siempre mobile-first
+- Accesibilidad: alt en imágenes, contraste AA mínimo
+- Commits en formato: feat/fix/docs: descripción
