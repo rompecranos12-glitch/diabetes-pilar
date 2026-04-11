@@ -1,0 +1,26 @@
+{
+  "webhooks": [
+    {
+      "id": "42146442-7342-4862-9d36-baa609129271",
+      "name": "Default Webhook",
+      "url": "",
+      "enabled": false,
+      "processInlineFields": false,
+      "responseHandling": "append",
+      "sendRenderedHtml": false,
+      "convertInternalLinksToObsidianURIs": false,
+      "includeRawContent": false
+    },
+    {
+      "id": "b15c4663-0b51-4dca-b2a7-8a2e8976beb5",
+      "name": "EMAIL",
+      "url": "https://martinnn.app.n8n.cloud/webhook-test/e634d721-48b0-4985-8a57-62ca4c7b3cfb",
+      "excludeAttachments": false,
+      "includeVariableNote": false,
+      "enabled": true,
+      "processInlineFields": false,
+      "responseHandling": "append",
+      "headers": ""
+    }
+  ]
+}
